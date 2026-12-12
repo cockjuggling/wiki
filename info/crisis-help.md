@@ -1,6 +1,7 @@
 # Help during a crisis
 
 Within Edinburgh there are a number of organisations geared to helping you during your darkest times. Below are a number of organisations previously discussed and how they can help you when you need them most.
+This page is an amalgamation of information from a variety of sources including a post from [Free-Frosting-2189](/u/Free-Frosting-2189) and their [post](https://www.reddit.com/r/Edinburgh/s/Bz5fjxLZhk).
 
 ## Check here first
 
@@ -55,30 +56,10 @@ Within Edinburgh there are a number of organisations geared to helping you durin
 - [Too Good to Go](https://www.toogoodtogo.com/en-gb)
 - [Porty Community Fridge](https://actionporty.com/projects/community-fridge/) - [Facebook Group](https://www.facebook.com/groups/portycommunityfridge/?locale=en_GB)
   - "Our main aim is to support the local environment by reducing food waste while also helping people in our community who may be experiencing food insecurity."
-  - [Contact by Email](mailto://portyfridge@gmail.com)
+  - [Contact by Email](mailto:portyfridge@gmail.com)
 - [Heart of Newhaven](https://www.heartofnewhaven.co.uk/regular-activities)
   - **Monday 2:30noon - 2pm: Community Lunch (£1)**
     "Free lunch for anyone in the community. No need to book, but please be punctual, and please [contact us](https://www.heartofnewhaven.co.uk/contact) if you have allergies or other requirements."
-
-## Advice Centres
-
-- [Citizens Advice Scotland](https://www.cas.org.uk/)
-- At risk of homelessness -  call [0808 178 2323](tel://0808 178 2323)  or speak to [Streetwork](https://www.simonscotland.org/get-help/our-support-services/homelessness-in-edinburgh/)
-
-## Telecoms
-
-If you don't have access to a mobile phone, then there are schemes to help.
-
-- ~~Tesco Mobile - [Little Helps](https://www.tescomobile.com/why-tesco-mobile/little-helps/little-helps-schemes)~~ Scheme closed in Dec 2022. [Tesco have however partnered with the Trussell Trust](https://www.trussell.org.uk/support-us/become-a-partner/our-partners/tesco-mobile) from this date.
-
-## Emergency money
-
-Scottish Welfare Fund – Crisis Grant (non-repayable).
-Universal Credit advance.
-Universal Credit hardship payment.
-Short-Term Benefit Advance.
-Budgeting Advance or Budgeting Loan (eligible expenses only).
-Charitable grants – Turn2us, Edinburgh Trust.
 
 ## Free meals and food deliveries
 
@@ -98,15 +79,35 @@ Charitable grants – Turn2us, Edinburgh Trust.
 [Grassmarket Community Project](https://grassmarket.org/coffee-saints-cafes/) – 86 Candlemaker Row - The Coffee Saint's branches have a "pay it forward" scheme allowing you to visit for a free meal.
 [Breakfast Bothy](https://www.thebreakfastbothy.com/) – 100 Melville Drive.
 [Ps & Gs Church](https://www.psandgs.org.uk) – 46 York Place - Check the [Church's Calendar](https://psandgs.churchcenter.com/calendar?view=list) for scheduled meals
-Care Van – mobile food provision.
+[Care Van](https://edinburghcitymission.org.uk/ministry/care-van/) – mobile food van run by the Edinburgh City Mission.
 
 [Edinburgh City Mission Resource](https://edinburghcitymission.org.uk/help/resources/free-food/)
 
 ## Food apps
 
 - [OLIO](https://www.olioapp.com/) – free surplus food.
-
 - [Too Good To Go](https://www.toogoodtogo.com/en-gb) – discounted food.
+  
+## Advice Centres
+
+- [Citizens Advice Scotland](https://www.cas.org.uk/)
+- At risk of homelessness -  call [0808 178 2323](tel:0808 178 2323)  or speak to [Streetwork](https://www.simonscotland.org/get-help/our-support-services/homelessness-in-edinburgh/)
+
+## Telecoms
+
+If you don't have access to a mobile phone, then there are schemes to help.
+
+- ~~Tesco Mobile - [Little Helps](https://www.tescomobile.com/why-tesco-mobile/little-helps/little-helps-schemes)~~ Scheme closed in Dec 2022.
+- [Tesco have however partnered with the Trussell Trust](https://www.trussell.org.uk/support-us/become-a-partner/our-partners/tesco-mobile) from this date.
+
+## Emergency money
+
+Scottish Welfare Fund – Crisis Grant (non-repayable).
+Universal Credit advance.
+Universal Credit hardship payment.
+Short-Term Benefit Advance.
+Budgeting Advance or Budgeting Loan (eligible expenses only).
+Charitable grants – Turn2us, Edinburgh Trust.
 
 ## Useful contacts
 

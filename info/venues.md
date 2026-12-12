@@ -7,7 +7,7 @@ Edinburgh has a number of theatres and cinemas to meet your entertainment needs.
 * [The Edinburgh Playhouse](https://www.playhousetheatre.com/) - Scotland's larges theatre with 3509 seats
   * Tickets are via [ATG TIcket](https://www.atgticket.com/venues/edinburgh-playhouse/)
 * [Festival Theatre](https://www.capitaltheatres.com/our-venues/festival-theatre/)
-* ~~[King's Theatre](https://www.capitaltheatres.com/our-venues/kings-theatre/)~~ - under renovation
+* [King's Theatre](https://www.capitaltheatres.com/our-venues/kings-theatre/)
 * [Studio Theatre](https://www.capitaltheatres.com/our-venues/studio-theatre/)
 * [Traverse Theatre](https://www.traverse.co.uk/)
 * [Royal Lyceum Theatre](https://lyceum.org.uk/)
