@@ -21,6 +21,11 @@
 - [Edinburgh Gay Men's Chorus](https://www.egmc.co.uk/)
 - [Pride Edinburgh](https://www.prideedinburgh.org/)
 
+## Sports Teams
+
+- Rugby
+  - [Caledonian Thebans](https://www.caledonianthebans.com/)
+
 ## Hairdressers
 
 These have been summarised from a [recent thread](https://www.reddit.com/r/Edinburgh/comments/1xwtc23/queer_womens_haircut/) on this topic
