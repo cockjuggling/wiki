@@ -7,7 +7,7 @@
   * [LNER](https://www.lner.co.uk/).
   * [Cross Country](https://www.crosscountrytrains.co.uk/).
   * [Avanti](https://www.avantiwestcoast.co.uk/).
-  * [Transpenine Express](https://www.tpexpress.co.uk/).
+  * [Transpennine Express](https://www.tpexpress.co.uk/).
   * [Lumo](https://www.lumo.co.uk/).
   * [Caledonian Sleeper](https://www.sleeper.scot/).
 

@@ -15,6 +15,8 @@ Thanks to [/u/EdiExplorer](https://www.reddit.com/user/EdiExplorer/) for the com
 * [Edinburgh Culture Minute](https://edinburghminute.substack.com/) SubStack for weekly listings.
 * [Resident Advisor](https://ra.co/).
 * [Dice](https://dice.fm/) for DJs.
+* [Townspot](https://www.townspot.co/uk/edinburgh)
+* [The Edinburgh Minute](https://www.edinburghminute.com/)
 
 ## Tickets for Gigs
 
