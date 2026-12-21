@@ -25,6 +25,7 @@ Listed below are a number of bars, societies and other hairdressers that have be
 - [Pride Edinburgh](https://www.prideedinburgh.org/)
 - [Dear Girls Club](https://www.deargirls.co.uk/)
 - [Edinburgh Queer Hiking](https://www.instagram.com/edinburghqueerhiking/)
+- [Queer by Nature](https://lgbthealth.org.uk/community-groups/queer-by-nature/)
 
 ## Book Clubs
 

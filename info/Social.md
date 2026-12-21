@@ -8,4 +8,4 @@
 
 ## Escape Rooms
 
-There's a whole page dedicated to this [here](/info/escape-rooms.md)
+There's a whole [page dedicated to this here](/info/escape-rooms.md)

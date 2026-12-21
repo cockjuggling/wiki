@@ -48,7 +48,7 @@ Edinburgh has great bus coverage and a recently opened, yet quite useless, tram 
 
 Using a car is not popular and not recommended. The traffic is not that much but parking is horrible. Also, owning a car in the UK will cost A LOT in insurance (we're talking £1000/year just for that) and the car's value depreciates very fast. Generally a very bad option for newcomers, unless if your workplace is in the middle of nowhere. You also have to drive on the left.  
 
-Low Emisson Zone
+Low Emission Zone
 Edinburgh now operates a [low emissions zone](https://www.edinburgh.gov.uk/low-emission-zone) for the core of the city for all private vehicles. The council website has all the information about the zone and what are the vehicle requirements for approved vehicles into this zone. Non-compliant vehicles will be subject to fines when they enter the zone. [Exemptions](https://www.edinburgh.gov.uk/low-emission-zone/lez-exemptions) can be applied for special use cases.
 
 ### Car Hire
