@@ -42,3 +42,10 @@ Whether you are a resident, a prospective student or even an inquisitive travele
 * [Charity Shops](/info/charity-shops.md)
 * [Driving Schools](/info/driving-schools.md)
 * [Launderettes](/info/launderettes.md)
+* [LGBTQA+ Links](/info/LGBTQ.md)
+
+## Becoming a Resident Information
+
+* [Renting Property](/residents-info/property-rental/Renting-Essentials.md)
+* [Internet Services](/residents-info/property-rental/internet-services.md)
+* [Banking](/residents-info/property-rental/banking.md)
