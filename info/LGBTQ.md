@@ -17,7 +17,7 @@ Listed below are a number of bars, societies and other hairdressers that have be
 
 ## Events
 
-- [My Queer Diary](https://myqueerdiary.substack.com/) - LGBTQ+ events for the week ahead in Edinburgh
+- [My Queer Diary](https://myqueerdiary.substack.com/) - LGBTQA+ events for the week ahead in Edinburgh
 
 ## Societies
 
