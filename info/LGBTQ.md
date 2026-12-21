@@ -1,5 +1,7 @@
 # LGBTQA+ in Edinburgh
 
+Listed below are a number of bars, societies and other hairdressers that have been previously discussed on [/r/edinburgh](/r/edinburgh) in relation to the LGBTQA+ community.
+
 ## Bars
 
 - [Regent Bar](https://theregentbar.co.uk/)
@@ -7,6 +9,7 @@
 - [The Street](http://www.thestreetbaredinburgh.co.uk/)
 - [The Dog House](https://thedoghouseedinburgh.co.uk/)
 - [The Tourmalet](https://www.facebook.com/TheTourmalet/)
+- [Edinburgh Dyke Bar](https://www.instagram.com/edinburghdykebar/)
 
 ## Cabaret
 
@@ -14,12 +17,24 @@
 
 ## Events
 
-- [My Queer Diary](https://myqueerdiary.substack.com/) - LGBTQ+ events for the week ahead in Edinburgh
+- [My Queer Diary](https://myqueerdiary.substack.com/) - LGBTQA+ events for the week ahead in Edinburgh
 
 ## Societies
 
 - [Edinburgh Gay Men's Chorus](https://www.egmc.co.uk/)
 - [Pride Edinburgh](https://www.prideedinburgh.org/)
+- [Dear Girls Club](https://www.deargirls.co.uk/)
+- [Edinburgh Queer Hiking](https://www.instagram.com/edinburghqueerhiking/)
+- [Queer by Nature](https://lgbthealth.org.uk/community-groups/queer-by-nature/)
+
+## Book Clubs
+
+- [Wuthering Dykes Book Club](https://www.instagram.com/wutheringdykesbookclub/)
+
+## Sports Teams
+
+- Rugby
+  - [Caledonian Thebans](https://www.caledonianthebans.com/)
 
 ## Hairdressers
 

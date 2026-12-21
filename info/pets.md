@@ -3,13 +3,26 @@
 ## Pet Shops
 
 - [Dofos](https://www.dofos.co.uk/) - 337 Leith Walk, EH6 8SD
-- Hill Lord & Co Pet Supplies - 8 Warrender Park Rd, EH9 1JQ
+- [Hill Lord & Co Pet Supplies](https://www.instagram.com/hilllordco/) - 8 Warrender Park Rd, EH9 1JQ
 - Capital Pets - 134 Easter Rd, EH7 5RJ
+- [Just Dogs](https://www.justdogsshop.co.uk/) - 14 Deanhaugh Street, Stockbridge, EH4 1LY
 
 ## Vets
 
-- Braid Vets, Leith Walk - 319 Leith Walk, EH6 8SA
-- Heritage Vets - 4 Thornybank Green, Dalkeith EH22 2NQ
+- [Braid Vets](https://braidvet.co.uk)
+  - Leith Walk - 319 Leith Walk, EH6 8SA
+  - Dalkeith - 21 Eskbank Rd, Dalkeith EH22 1HG
+  - Craigmiller Park - 171 Mayfield Rd, Edinburgh EH9 3AZ
+
+- [Leith Vets](https://www.leithvets.co.uk/) - Leith Walk - 11 Salamander Place, EH6 7GA
+
+- [Dundas Veterinary Group](https://www.dundasvetgroup.co.uk/)
+  - Dundas Street
+  - Granton Road
+  - Oxgangs Road
+  - Lochend Road South
+
+- [Heritage Vets](https://heritagevets.co.uk/) - 4 Thornybank Green, Dalkeith EH22 2NQ
 
 ## Dog Parks
 
