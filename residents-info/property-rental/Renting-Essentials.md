@@ -28,7 +28,7 @@ Edinburgh is generally very safe and you will be fine most of the time. There ar
 
 ## Transportation
 
-Transportation costs should factor into your budgeting. If you need to use the bus services daily, you will need a bus pass (costs £62.50 per month for student, £73 for everyone else). IF you take into account commuting time, a cheaper flat may just not worth it in the end. If your university or work place is in the outskirts of Edinburgh, you should still target to live in the city centre, because this is where the fun is and otherwise you will end up isolated and not making the most of your time here (Heriot-Watt students are subject to this problem). Just make sure you're living near a bus that takes you to your daily destination instead of living outside Edinburgh.  
+Transportation costs should factor into your budgeting. If you need to use the bus services daily, you will need a bus pass (costs £58 per month for student, £74 for everyone else). If you take into account commuting time, a cheaper flat may just not worth it in the end. If your university or work place is in the outskirts of Edinburgh, you should still target to live in the city centre, because this is where the fun is and otherwise you will end up isolated and not making the most of your time here (Heriot-Watt students are subject to this problem). Just make sure you're living near a bus that takes you to your daily destination instead of living outside Edinburgh.  
 
 Another thing to consider is local amenities. For example, it is better to live near a large super market and it will probably save you money in the long run (buy your food every day rather than takeaway). There are many small super markets but usually the range of products on offer is boring and suited for people who don't have time to cook.  
 
@@ -47,6 +47,9 @@ Edinburgh has great bus coverage and a recently opened, yet quite useless, tram 
 ### Private Car Ownership
 
 Using a car is not popular and not recommended. The traffic is not that much but parking is horrible. Also, owning a car in the UK will cost A LOT in insurance (we're talking £1000/year just for that) and the car's value depreciates very fast. Generally a very bad option for newcomers, unless if your workplace is in the middle of nowhere. You also have to drive on the left.  
+
+Low Emisson Zone
+Edinburgh now operates a [low emissions zone](https://www.edinburgh.gov.uk/low-emission-zone) for the core of the city for all private vehicles. The council website has all the information about the zone and what are the vehicle requirements for approved vehicles into this zone. Non-compliant vehicles will be subject to fines when they enter the zone. [Exemptions](https://www.edinburgh.gov.uk/low-emission-zone/lez-exemptions) can be applied for special use cases.
 
 ### Car Hire
 

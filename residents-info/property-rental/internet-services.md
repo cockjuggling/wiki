@@ -14,4 +14,4 @@ There are a few methods of gaining internet access in Edinburgh:
    2. [EE](https://ee.co.uk/broadband/mobile-broadband)
    3. [Vodafone](https://www.vodafone.co.uk/gigacube?icmp=uk~1_consumer~topnav~2_why_vodafone~3_5g~5_5g_broadband&linkpos=topnav~1~2~3~5)
 
-Most of the communication companies above will try to tie you in long-term contracts (typically 24 months) that you cannot exit from without facing a penalty, or paying off the contract. You should try to avoid this, it may cost you more but you will regret it less. Test a provider before you commit to them.  
+Most of the communication companies above will try to tie you in long-term contracts (typically 24 months) that you cannot exit from without facing a penalty, or paying off the contract. You should try to avoid this, it may cost you more but you will regret it less.  
